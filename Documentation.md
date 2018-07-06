@@ -1,6 +1,7 @@
 # Documentation
 
 Welcome to the UsefulDB documentation! This document can change, sometimes visit this page.
+Coming soon i'wll made beautiful version of documentation on site scgofficial.esy.es/UsefulDB/
 
 ## Class create
 
@@ -49,3 +50,15 @@ This subclass contain 2 functions:
 Function params() contain 2 arguments:
 -name
 -columns
+
+Argument "name" will give name for table, "columns" will give count of columns in table: you need 1 column? 2? 3? more? Framework made this special for you.
+
+## Class delete
+
+This class contain 3 class and 1 function:
+-class user
+-class table
+-class database
+-function info
+
+### :/ subclass 
