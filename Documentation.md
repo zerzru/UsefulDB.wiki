@@ -106,16 +106,16 @@ This feature will added coming soon
 
 # Examples
 
-Creating:
-create.user.params(name='Admin', password='12345', confirm=True)
-create.table.params(name='TestTable', 3)
-(this command will ask you column name, length, type and primary)
-create.database.params(name='TestDB')
+Creating: <br>
+create.user.params(name='Admin', password='12345', confirm=True) <br>
+create.table.params(name='TestTable', 3) <br>
+(this command will ask you column name, length, type and primary) <br>
+create.database.params(name='TestDB') <br>
 
-Deleting:
-delete.user.params(name='Admin', password='12345', confirm=True)
-delete.table.params(name='TestTable', confirm=True)
-delete.database.params(name='TestDB', confirm=True)
+Deleting: <br>
+delete.user.params(name='Admin', password='12345', confirm=True) <br>
+delete.table.params(name='TestTable', confirm=True) <br>
+delete.database.params(name='TestDB', confirm=True) <br>
 
-Change(edit):
+Change(edit): <br>
 This feature will added coming soon
