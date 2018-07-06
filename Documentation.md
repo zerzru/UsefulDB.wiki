@@ -1,7 +1,7 @@
 # Documentation
 
 Welcome to the UsefulDB documentation! This document can change, sometimes visit this page.
-Coming soon i'wll made beautiful version of documentation on site scgofficial.esy.es/UsefulDB/
+Coming soon i'wll made beautiful version of documentation on site https://scgofficial.esy.es/UsefulDB/
 
 ## Class create
 
