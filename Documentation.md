@@ -61,4 +61,61 @@ This class contain 3 class and 1 function:
 -class database
 -function info
 
-### :/ subclass 
+### :/ subclass user
+
+This subclass contain 2 functions:
+-info()
+-params()
+
+Function params() contain 5 arguments:
+-name
+-password
+-confirm
+-save
+-why
+
+Argument "name" - name of user(argument password - too), confirm(=False) - for safe. Argument "save" - save(=True) old file or no. If save=True, you will see file root_SAVED.json. Argument why - create TXT-file "why.txt". It's like Git commit.
+
+### :/ subclass table
+
+This subclass contain 2 functions:
+-info()
+-params()
+
+Function params() contain 2 arguments:
+-name
+-confirm
+
+Name - table name, confirm - safe
+
+### :/ subclass database
+
+This subclass contain 2 functions:
+-info()
+-params()
+
+Function params() contain 2 arguments:
+-name
+-confirm
+
+Name - database name, confirm - safe
+
+## Class change(edit)
+
+This feature will added coming soon
+
+# Examples
+
+Creating:
+create.user.params(name='Admin', password='12345', confirm=True)
+create.table.params(name='TestTable', 3)
+(this command will ask you column name, length, type and primary)
+create.database.params(name='TestDB')
+
+Deleting:
+delete.user.params(name='Admin', password='12345', confirm=True)
+delete.table.params(name='TestTable', confirm=True)
+delete.database.params(name='TestDB', confirm=True)
+
+Change(edit):
+This feature will added coming soon
